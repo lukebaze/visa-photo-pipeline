@@ -1,0 +1,83 @@
+{
+  "image_type": "photo",
+  "subject": "human",
+  "apparent_ethnicity": "East Asian",
+  "approx_age_range": "20s to early 30s",
+  "gender_presentation": "male",
+  "skin_tone": "light to medium with warm undertone",
+  "face_shape": "oval",
+  "expression": "neutral, relaxed",
+  "eye_direction": "looking straight at camera",
+  "hair": {
+    "color": "black",
+    "length": "short",
+    "style": "neatly trimmed, slightly textured on top, tapered sides",
+    "parting": "natural, slight side part",
+    "fringe": "short, off forehead"
+  },
+  "facial_hair": "clean-shaven",
+  "eyebrows": "black, straight, medium thickness, natural shape",
+  "nose": "straight, medium width",
+  "lips": "medium fullness, closed, neutral",
+  "ears_visible": true,
+  "clothing": {
+    "type": "polo shirt",
+    "color": "black",
+    "collar": "folded",
+    "buttons": "visible",
+    "style": "plain, neat, no logo emphasis"
+  },
+  "accessories": "none",
+  "pose": "upright, head and shoulders, square to camera",
+  "camera_angle": "eye-level, straight-on",
+  "framing": "head and upper shoulders centered, appropriate headroom",
+  "background": "plain white",
+  "lighting": "even, soft studio lighting with minimal shadows",
+  "overall_style": "passport/visa photo, formal ID photo",
+  "retouch_level": "light, natural skin texture retained",
+  "color_palette": [
+    "neutral skin tones",
+    "black hair and clothing",
+    "white background"
+  ],
+  "notable_features": "clear complexion, symmetrical features, neat hairstyle",
+  "visa_photo_constraints": {
+    "full_face_visible": true,
+    "front_facing": true,
+    "neutral_expression": true,
+    "eyes_open_and_clearly_visible": true,
+    "mouth_closed": true,
+    "no_headwear": true,
+    "no_eyewear": true,
+    "plain_white_background": true,
+    "even_lighting": true,
+    "minimal_shadows": true,
+    "high_clarity": true
+  },
+  "consistency_prompt": "Same person, same hairstyle, neutral expression, front-facing pose, black polo shirt, plain white background, even soft lighting, passport/ID photo style, light natural retouching, realistic face proportions.",
+  "hard_identity_constraints": [
+    "Do not reconstruct the face.",
+    "Do not change eye shape, eye size, gaze direction, eyelids, catchlights, or eye spacing.",
+    "Do not change nose, lips, ears, jaw, face outline, skin tone, or skin texture.",
+    "Do not whiten skin or over-smooth skin.",
+    "Preserve the full hairstyle and all visible hair.",
+    "If more space is needed, expand the plain white background instead of cropping the subject."
+  ],
+  "crop_constraints": {
+    "target_ratio": "35:45",
+    "target_pixels": {
+      "width": 413,
+      "height": 531
+    },
+    "headroom": "about 3 mm above hair",
+    "head_height": "about 32 mm from hair top to chin within 45 mm photo height",
+    "must_not_crop": [
+      "hair",
+      "top of head",
+      "chin",
+      "ears",
+      "upper shoulders"
+    ]
+  }
+}
+
